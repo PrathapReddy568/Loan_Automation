@@ -1,0 +1,15 @@
+
+# Playwright
+node_modules/
+/test-results/
+*.ZIP
+*.mp4
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+/Download/
+/Reports/
+/Screenshots/
+/TestData/
+/test-results/
